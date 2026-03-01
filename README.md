@@ -1,73 +1,73 @@
-# Welcome to your Lovable project
+Create a professional GitHub README.md file for a hackathon project with the following details.
 
-## Project info
+Project Title:
+AI-Based Bank Statement Intelligence & Financial Health Analyzer
 
-**URL**: https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID
+Project Description:
+This project will be a web application that analyzes bank statements (PDF or CSV) and generates meaningful financial insights. The system will automatically extract transactions, categorize expenses, detect hidden costs and recurring payments, and provide a financial health score to help users understand their spending habits.
 
-## How can I edit this code?
+Use future tense while writing (will be used, will generate, will analyze, etc.).
 
-There are several ways of editing your application.
+Include the following sections in the README:
 
-**Use Lovable**
+1. Project Overview
+Explain that the platform will analyze bank statements and convert complex financial data into easy-to-understand insights.
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and start prompting.
+2. Key Features
+Include features such as:
+- Upload bank statements in PDF or CSV format
+- Automatic transaction extraction
+- AI-based expense categorization
+- Monthly spending analytics
+- Hidden cost and recurring expense detection
+- Financial health score generation
+- Interactive dashboards with charts
 
-Changes made via Lovable will be committed automatically to this repo.
+3. Technical Stack
 
-**Use your preferred IDE**
+Frontend:
+React.js will be used to build an interactive and responsive user interface.
+HTML / CSS / JavaScript will be used for designing responsive UI components.
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+Backend:
+Node.js will handle server-side logic and API requests.
+Express.js will be used to create REST APIs for file upload, processing, analytics, and authentication.
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+Database:
+MongoDB will be used as a NoSQL database to store users, transactions, categorized expenses, recurring payments, and financial analysis results.
 
-Follow these steps:
+Libraries:
+pdf-parse will extract transaction data from PDF bank statements.
+csv-parser will convert CSV files into structured transaction data.
 
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
+Visualization:
+Chart.js will be used to display financial analytics and spending insights.
 
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
+4. System Workflow
+Explain the process step by step:
+User uploads bank statement → backend processes file → transactions extracted → stored in MongoDB → AI analyzes transactions → insights displayed on dashboard.
 
-# Step 3: Install the necessary dependencies.
-npm i
+5. Project Architecture
+Describe the architecture:
+User → React Frontend → Node.js + Express Backend → File Parsing → MongoDB → Analytics Dashboard.
 
-# Step 4: Start the development server with auto-reloading and an instant preview.
-npm run dev
-```
+6. Folder Structure
+Provide a basic project structure including frontend, backend, database, and README.
 
-**Edit a file directly in GitHub**
+7. Installation Steps
+Include commands for cloning the repository, installing dependencies, and running the project.
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+8. Example Input
+Provide example bank transaction records.
 
-**Use GitHub Codespaces**
+9. Expected Output
+Show outputs such as spending charts, expense categories, hidden cost alerts, and financial health score.
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
+10. Future Enhancements
+Include possible improvements like:
+- AI-based financial recommendations
+- Budget prediction
+- Multi-bank support
+- SMS transaction analysis
 
-## What technologies are used for this project?
-
-This project is built with:
-
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
-
-## How can I deploy this project?
-
-Simply open [Lovable](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and click on Share -> Publish.
-
-## Can I connect a custom domain to my Lovable project?
-
-Yes, you can!
-
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+Make the README well structured and professional so that it looks suitable for a hackathon GitHub repository.
